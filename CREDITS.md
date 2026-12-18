@@ -1,0 +1,1 @@
+The way the wheel talks to the game (DirectInput program, local WebSocket, NUI page, client script) follows FiveM-SimRig-Bridge by xxtomppaxx, MIT, license beside this file. The force recipe follows the published manual of ikt's Manual Transmission (no code from it).

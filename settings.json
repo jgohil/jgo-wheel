@@ -1,0 +1,1 @@
+{"Device": "G29", "Throttle": "Z", "Brake": "RotationZ", "MaxForce": 0.5, "Pull": 1.0, "Detail": 2.3, "DamperMax": 60, "DamperMin": 25, "DeadSpot": 0.08, "Invert": true, "Port": 8765, "Road": 0.12, "Angle": 360, "Stop": 0.6}
